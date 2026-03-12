@@ -1,0 +1,40 @@
+{
+  "providers": {
+    "openai": {
+      "currentUsage": { "requests": 0, "tokens": 0 },
+      "limits": { "requestsPerMinute": 500, "tokensPerMinute": 200000 },
+      "lastReset": null,
+      "available": true
+    },
+    "anthropic": {
+      "currentUsage": { "requests": 0, "tokens": 0 },
+      "limits": { "requestsPerMinute": 1000, "tokensPerMinute": 400000 },
+      "lastReset": null,
+      "available": true
+    },
+    "google": {
+      "currentUsage": { "requests": 0, "tokens": 0 },
+      "limits": { "requestsPerMinute": 360, "tokensPerMinute": 1000000 },
+      "lastReset": null,
+      "available": true
+    },
+    "cohere": {
+      "currentUsage": { "requests": 0, "tokens": 0 },
+      "limits": { "requestsPerMinute": 1000, "tokensPerMinute": 300000 },
+      "lastReset": null,
+      "available": true
+    },
+    "mistral": {
+      "currentUsage": { "requests": 0, "tokens": 0 },
+      "limits": { "requestsPerMinute": 600, "tokensPerMinute": 500000 },
+      "lastReset": null,
+      "available": true
+    },
+    "local": {
+      "currentUsage": { "requests": 0, "tokens": 0 },
+      "limits": { "requestsPerMinute": 9999, "tokensPerMinute": 9999999 },
+      "lastReset": null,
+      "available": true
+    }
+  }
+}

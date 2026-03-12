@@ -1,0 +1,27 @@
+# API Router Configuration
+# Copy this file to config.yaml and customize
+
+routing:
+  strategy: balanced  # cost | speed | quality | balanced
+  maxCostPerRequest: 0.10
+  timeoutMs: 30000
+
+providers:
+  preferred:
+    - anthropic
+    - openai
+    - google
+  fallback:
+    - mistral
+    - cohere
+    - local
+
+limits:
+  preemptiveSwitch: true
+  preemptiveThreshold: 0.90
+  maxRetries: 3
+
+analytics:
+  enabled: true
+  trackCosts: true
+  trackLatency: true

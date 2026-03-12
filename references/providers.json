@@ -1,0 +1,147 @@
+{
+  "providers": {
+    "openai": {
+      "name": "OpenAI",
+      "models": {
+        "gpt-4o": {
+          "costPer1kTokens": { "input": 0.005, "output": 0.015 },
+          "maxTokens": 128000,
+          "quality": 0.95,
+          "speed": 0.8,
+          "capabilities": ["text", "code", "reasoning", "vision"]
+        },
+        "gpt-4o-mini": {
+          "costPer1kTokens": { "input": 0.00015, "output": 0.0006 },
+          "maxTokens": 128000,
+          "quality": 0.82,
+          "speed": 0.92,
+          "capabilities": ["text", "code", "reasoning"]
+        }
+      },
+      "rateLimits": {
+        "requestsPerMinute": 500,
+        "tokensPerMinute": 200000
+      },
+      "baseUrl": "https://api.openai.com/v1",
+      "envKey": "OPENAI_API_KEY"
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "models": {
+        "claude-sonnet-4-6": {
+          "costPer1kTokens": { "input": 0.003, "output": 0.015 },
+          "maxTokens": 200000,
+          "quality": 0.93,
+          "speed": 0.85,
+          "capabilities": ["text", "code", "reasoning", "vision"]
+        },
+        "claude-haiku-4-5": {
+          "costPer1kTokens": { "input": 0.0008, "output": 0.004 },
+          "maxTokens": 200000,
+          "quality": 0.80,
+          "speed": 0.95,
+          "capabilities": ["text", "code", "reasoning"]
+        }
+      },
+      "rateLimits": {
+        "requestsPerMinute": 1000,
+        "tokensPerMinute": 400000
+      },
+      "baseUrl": "https://api.anthropic.com/v1",
+      "envKey": "ANTHROPIC_API_KEY"
+    },
+    "google": {
+      "name": "Google AI",
+      "models": {
+        "gemini-2.0-flash": {
+          "costPer1kTokens": { "input": 0.0001, "output": 0.0004 },
+          "maxTokens": 1000000,
+          "quality": 0.85,
+          "speed": 0.93,
+          "capabilities": ["text", "code", "reasoning", "vision"]
+        },
+        "gemini-2.0-pro": {
+          "costPer1kTokens": { "input": 0.00125, "output": 0.005 },
+          "maxTokens": 1000000,
+          "quality": 0.92,
+          "speed": 0.82,
+          "capabilities": ["text", "code", "reasoning", "vision"]
+        }
+      },
+      "rateLimits": {
+        "requestsPerMinute": 360,
+        "tokensPerMinute": 1000000
+      },
+      "baseUrl": "https://generativelanguage.googleapis.com/v1",
+      "envKey": "GOOGLE_AI_API_KEY"
+    },
+    "cohere": {
+      "name": "Cohere",
+      "models": {
+        "command-r-plus": {
+          "costPer1kTokens": { "input": 0.003, "output": 0.015 },
+          "maxTokens": 128000,
+          "quality": 0.88,
+          "speed": 0.80,
+          "capabilities": ["text", "code", "reasoning"]
+        },
+        "command-r": {
+          "costPer1kTokens": { "input": 0.0005, "output": 0.0015 },
+          "maxTokens": 128000,
+          "quality": 0.78,
+          "speed": 0.90,
+          "capabilities": ["text", "code"]
+        }
+      },
+      "rateLimits": {
+        "requestsPerMinute": 1000,
+        "tokensPerMinute": 300000
+      },
+      "baseUrl": "https://api.cohere.ai/v1",
+      "envKey": "COHERE_API_KEY"
+    },
+    "mistral": {
+      "name": "Mistral AI",
+      "models": {
+        "mistral-large": {
+          "costPer1kTokens": { "input": 0.002, "output": 0.006 },
+          "maxTokens": 128000,
+          "quality": 0.90,
+          "speed": 0.85,
+          "capabilities": ["text", "code", "reasoning"]
+        },
+        "mistral-small": {
+          "costPer1kTokens": { "input": 0.0002, "output": 0.0006 },
+          "maxTokens": 128000,
+          "quality": 0.75,
+          "speed": 0.95,
+          "capabilities": ["text", "code"]
+        }
+      },
+      "rateLimits": {
+        "requestsPerMinute": 600,
+        "tokensPerMinute": 500000
+      },
+      "baseUrl": "https://api.mistral.ai/v1",
+      "envKey": "MISTRAL_API_KEY"
+    },
+    "local": {
+      "name": "Local Model",
+      "models": {
+        "local-default": {
+          "costPer1kTokens": { "input": 0, "output": 0 },
+          "maxTokens": 8192,
+          "quality": 0.65,
+          "speed": 0.70,
+          "capabilities": ["text", "code"]
+        }
+      },
+      "rateLimits": {
+        "requestsPerMinute": 9999,
+        "tokensPerMinute": 9999999
+      },
+      "baseUrl": "http://localhost:11434/v1",
+      "envKey": null
+    }
+  }
+}

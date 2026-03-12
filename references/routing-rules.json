@@ -1,0 +1,36 @@
+{
+  "strategies": {
+    "cost": {
+      "description": "Minimize cost, use cheapest available provider",
+      "weights": { "cost": 0.8, "speed": 0.1, "quality": 0.1 }
+    },
+    "speed": {
+      "description": "Minimize latency, use fastest available provider",
+      "weights": { "cost": 0.1, "speed": 0.8, "quality": 0.1 }
+    },
+    "quality": {
+      "description": "Maximize output quality, use best available model",
+      "weights": { "cost": 0.1, "speed": 0.1, "quality": 0.8 }
+    },
+    "balanced": {
+      "description": "Balance cost, speed, and quality equally",
+      "weights": { "cost": 0.33, "speed": 0.34, "quality": 0.33 }
+    }
+  },
+  "complexityThresholds": {
+    "simple": { "maxTokens": 100, "minQuality": 0.65 },
+    "moderate": { "maxTokens": 1000, "minQuality": 0.78 },
+    "complex": { "maxTokens": 10000, "minQuality": 0.88 }
+  },
+  "fallbackPolicy": {
+    "maxRetries": 3,
+    "preemptiveSwitch": true,
+    "preemptiveThreshold": 0.90,
+    "fallbackOrder": ["openai", "anthropic", "google", "mistral", "cohere", "local"]
+  },
+  "defaults": {
+    "strategy": "balanced",
+    "maxCostPerRequest": 0.10,
+    "timeoutMs": 30000
+  }
+}

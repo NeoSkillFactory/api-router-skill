@@ -1,0 +1,28 @@
+{
+  "name": "api-router-skill",
+  "version": "1.0.0",
+  "description": "Automatically routes prompts to optimal AI models based on cost-depth settings, rate limits, and performance benchmarks",
+  "main": "scripts/router.js",
+  "scripts": {
+    "start": "node scripts/router.js",
+    "test": "node --test scripts/tests/router.test.js scripts/tests/integration.test.js",
+    "monitor": "node scripts/monitor.js",
+    "analytics": "node scripts/analytics.js"
+  },
+  "keywords": [
+    "api-router",
+    "ai-routing",
+    "rate-limit",
+    "fallback",
+    "load-balancing",
+    "cost-optimization",
+    "openclaw"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "yaml": "^2.3.4"
+  }
+}
